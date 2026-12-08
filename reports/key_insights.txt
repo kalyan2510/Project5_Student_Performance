@@ -1,0 +1,6 @@
+KEY INSIGHTS & RECOMMENDATIONS (PROJECT 5)
+1. Prior Grades Dominate Outcomes: G2 (r = 0.91) and G1 (r = 0.80) have the strongest positive correlation with G3. Early intervention after Period 1 (G1) is the highest-leverage action.
+2. Past Failures Hurt Performance: Past failures show a strong negative correlation with G3 (r = -0.38); students with 0 failures average significantly higher scores than those with 1+ failures.
+3. Study Time & Aspirations Matter: Students studying >5 hours/week and those aiming for higher education ('higher = yes') consistently outperform peers.
+4. Zero-Grade Outliers: 53 students with passing G1/G2 scores recorded G3 = 0 (likely exam absence/dropout rather than pure academic inability).
+5. Limitations: Observational survey data from two Portuguese secondary schools (2005-2006) with self-reported variables; reflects correlation rather than causation.
